@@ -9,8 +9,8 @@ generator client {
 
 datasource db {
   provider = "postgresql"
-  // Prisma 7: URL koneksi tidak lagi dideklarasikan di sini, melainkan di prisma.config.ts
 }
+
 
 enum Priority {
   low
@@ -41,3 +41,5 @@ model User {
 
   @@map("users")
 }
+
+
